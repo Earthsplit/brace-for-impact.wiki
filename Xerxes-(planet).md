@@ -1,0 +1,1 @@
+**Xerxes** is the name of the planet, on which pretty much all of Brace for Impact takes place. It is a rocky planet slightly smaller than Earth and has [a single moon](https://github.com/Earthsplit/brace-for-impact/wiki/algea).
